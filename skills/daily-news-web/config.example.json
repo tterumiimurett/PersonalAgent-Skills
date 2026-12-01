@@ -1,0 +1,33 @@
+{
+  "status": "draft_needs_configuration",
+  "language": "zh-CN",
+  "topics": [],
+  "sources": {
+    "preferred": [],
+    "excluded": []
+  },
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "local_time": null,
+    "enabled": false
+  },
+  "selection": {
+    "window_hours": 24,
+    "max_items": 10,
+    "criteria": [
+      "主题相关性",
+      "证据质量",
+      "实际影响"
+    ]
+  },
+  "website": {
+    "template": "templates/page.html",
+    "output_directory": "output",
+    "target": null,
+    "publication": "draft"
+  },
+  "delivery": {
+    "channel": null
+  },
+  "note": "所有参数均为示例，不代表已恢复的历史设置。主题必须配置；调度、发布与交付需宿主实际提供。"
+}
